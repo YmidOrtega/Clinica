@@ -6,9 +6,6 @@ electronic health invoicing to the DIAN and the Ministry of Health, and an invoi
 runs on a local language model.
 
 [![Backend CI](https://github.com/YmidOrtega/Clinica/actions/workflows/backend-ci.yml/badge.svg)](https://github.com/YmidOrtega/Clinica/actions/workflows/backend-ci.yml)
-[![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk)](https://openjdk.org/)
-[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5.14-6DB33F?logo=springboot)](https://spring.io/projects/spring-boot)
-[![Spring Cloud](https://img.shields.io/badge/Spring%20Cloud-2025.0.1-6DB33F?logo=spring)](https://spring.io/projects/spring-cloud)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 > Portfolio project. It implements current Colombian regulations (health e-invoicing, RIPS under
@@ -227,15 +224,12 @@ MIT. See [LICENSE](LICENSE).
 
 ---
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/engine-plate-dark.svg" />
+  <img src="docs/img/engine-plate-light.svg" alt="Engine plate: Clínica, handbuilt by Ymid Ortega, IPS, microservices, DIAN health e-invoicing, since 2025. Its serial number is the CUFE of invoice SETP990000000, a 48-byte SHA-384" width="880" />
+</picture>
 
-**Built with ☕ Java and 🩺 Healthcare Engineering**
-
-**by [Ymid Ortega](https://github.com/YmidOrtega)**
-
-[![GitHub](https://img.shields.io/badge/GitHub-YmidOrtega-181717?logo=github)](https://github.com/YmidOrtega)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?logo=linkedin)](https://linkedin.com/in/ymidortega)
-
-*If you found this project useful, consider giving it a ⭐!*
-
-</div>
+<sub>The serial number is the CUFE of invoice SETP990000000: the SHA-384 of its fields in the order the
+DIAN publishes, the code that identifies an electronic invoice in Colombia.
+[`CufeTest`](BackEnd-Clinica/billing-service/src/test/java/com/ClinicaDeYmid/billing_service/domain/CufeTest.java)
+pins every byte. By [Ymid Ortega](https://github.com/YmidOrtega).</sub>
