@@ -225,11 +225,12 @@ MIT. See [LICENSE](LICENSE).
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/engine-plate-dark.svg" />
-  <img src="docs/img/engine-plate-light.svg" alt="Engine plate: Clínica, handbuilt by Ymid Ortega, IPS, microservices, DIAN health e-invoicing, since 2025. Its serial number is the CUFE of invoice SETP990000000, a 48-byte SHA-384" width="880" />
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/seal-dark.svg" />
+  <img src="docs/img/seal-light.svg" alt="Seal: Clínica, handbuilt by Ymid, IPS, microservices, DIAN health e-invoicing, since 2025. Its serial number is the CUFE of invoice SETP990000000, a 48-byte SHA-384" width="880" />
 </picture>
 
 <sub>The serial number is the CUFE of invoice SETP990000000: the SHA-384 of its fields in the order the
 DIAN publishes, the code that identifies an electronic invoice in Colombia.
 [`CufeTest`](BackEnd-Clinica/billing-service/src/test/java/com/ClinicaDeYmid/billing_service/domain/CufeTest.java)
-pins every byte. By [Ymid Ortega](https://github.com/YmidOrtega).</sub>
+pins every byte.
+Each tick of the ring is one of its 48 bytes. By [Ymid Ortega](https://github.com/YmidOrtega).</sub>
